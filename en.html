@@ -507,20 +507,6 @@
     .intro-photo { position: relative; min-height: 520px; overflow: visible !important; }
     .intro-photo:hover img { transform: none; }
     .intro-photo > img { position: absolute; inset: 0; }
-    .intro-inset {
-      position: absolute; left: -3.5rem; bottom: 3.5rem;
-      width: 34%; aspect-ratio: 3/4;
-      border: 6px solid var(--white);
-      box-shadow: 0 12px 40px rgba(16,15,13,0.18);
-      overflow: hidden;
-    }
-    .intro-inset { z-index: 2; margin: 0; }
-    .intro-inset figcaption {
-      position: absolute; left: 0.6rem; bottom: 0.5rem;
-      font-family: var(--serif); font-size: 0.9rem; color: var(--white);
-      text-shadow: 0 1px 6px rgba(0,0,0,0.5);
-    }
-    .intro-inset img { width: 100%; height: 100%; object-fit: cover; display: block; }
     .intro-links { display: flex; gap: 2rem; flex-wrap: wrap; }
 
     /* ─── INTESTAZIONE SEZIONI ─── */
@@ -591,16 +577,6 @@
     .gal-item:hover img { transform: scale(1.05); }
     .gal-item.hidden { display: none; }
 
-    /* ─── COME ERAVAMO ─── */
-    #storia { padding: 7rem 8vw; background: var(--white); border-top: 1px solid var(--bone); }
-    .storia-grid { display: grid; grid-template-columns: repeat(5, 1fr); gap: 6px; }
-    .storia-item { aspect-ratio: 4/3; overflow: hidden; border: none; padding: 0; background: var(--stone); cursor: zoom-in; }
-    .storia-item img {
-      width: 100%; height: 100%; object-fit: cover; display: block;
-      filter: sepia(0.25) saturate(0.85);
-      transition: transform 0.7s cubic-bezier(0.25,0.46,0.45,0.94), filter 0.4s;
-    }
-    .storia-item:hover img { transform: scale(1.05); filter: none; }
     .map-photo { width: 100%; aspect-ratio: 4/3; object-fit: cover; display: block; margin-bottom: 2rem; }
 
     /* ─── SEZIONI RICHIUDIBILI ─── */
@@ -874,10 +850,7 @@
       .fold { max-height: 520px; }
       .fold.fold-sm { max-height: 260px; }
       .rooms-grid { grid-template-columns: 1fr 1fr; }
-      .storia-grid { grid-template-columns: repeat(3, 1fr); }
-      #storia { padding: 5rem 2rem; }
       #camere, #gallery { padding: 5rem 2rem; }
-      .intro-inset { display: none; }
       #nav { grid-template-columns: auto 1fr; padding: 1rem 1.5rem; }
       #nav.scrolled { padding: 0.8rem 1.25rem; }
       .nav-logo { justify-self: start; text-align: left; }
@@ -917,7 +890,6 @@
       .nav-logo { font-size: 0.95rem; letter-spacing: 0.02em; }
       .nav-cta { padding: 0.45rem 0.9rem; letter-spacing: 0.14em; }
       .rooms-grid { grid-template-columns: 1fr; }
-      .storia-grid { grid-template-columns: repeat(2, 1fr); }
       .lb-btn.prev { left: 0.3rem; } .lb-btn.next { right: 0.3rem; }
       .features-grid { grid-template-columns: 1fr; }
       #features { padding: 5rem 2rem; }
@@ -972,10 +944,6 @@
   </div>
   <div class="intro-photo">
     <img src="foto/trullo-coni-cortile-01.jpg" alt="The stone cones of Trullo Rocca Santa" loading="lazy" />
-    <figure class="intro-inset">
-      <img src="foto/storico-2007-trulli-facciata-intro-sm.jpg" alt="The trullo in 2007, before the restoration" loading="lazy" />
-      <figcaption>2007</figcaption>
-    </figure>
   </div>
 </section>
 
@@ -1218,33 +1186,6 @@
   <button class="fold-btn" type="button" data-target="galFold" data-open="Show less" data-closed="Show all photos">Show all photos</button>
 </section>
 
-<!-- ═══════════ COME ERAVAMO ═══════════ -->
-<section id="storia">
-  <div class="section-head">
-    <span class="eyebrow">How it was</span>
-    <h2>Rocca Santa before the restoration</h2>
-    <p>This is how the trulli looked in 2007, before the works: whitewash, dry-stone walls, the family in the garden.</p>
-  </div>
-  <div class="fold fold-sm" id="storiaFold">
-  <div class="storia-grid">
-    <button class="storia-item" type="button" data-full="foto/storico-2007-trulli-facciata-01.jpg"><img src="foto/storico-2007-trulli-facciata-01-sm.jpg" alt="The trulli before the restoration" loading="lazy" /></button>
-    <button class="storia-item" type="button" data-full="foto/storico-2007-cono-facciata-01.jpg"><img src="foto/storico-2007-cono-facciata-01-sm.jpg" alt="The main cone" loading="lazy" /></button>
-    <button class="storia-item" type="button" data-full="foto/storico-2007-ingresso-01.jpg"><img src="foto/storico-2007-ingresso-01-sm.jpg" alt="The entrance" loading="lazy" /></button>
-    <button class="storia-item" type="button" data-full="foto/storico-2007-trulli-scala-01.jpg"><img src="foto/storico-2007-trulli-scala-01-sm.jpg" alt="The steps on the trullo" loading="lazy" /></button>
-    <button class="storia-item" type="button" data-full="foto/storico-2007-bambini-sul-tetto-01.jpg"><img src="foto/storico-2007-bambini-sul-tetto-01-sm.jpg" alt="Children on the roof" loading="lazy" /></button>
-    <button class="storia-item" type="button" data-full="foto/storico-2007-bambino-davanti-trulli-01.jpg"><img src="foto/storico-2007-bambino-davanti-trulli-01-sm.jpg" alt="In front of the trulli" loading="lazy" /></button>
-    <button class="storia-item" type="button" data-full="foto/storico-2007-trulli-con-persone-01.jpg"><img src="foto/storico-2007-trulli-con-persone-01-sm.jpg" alt="Family in front of the trullo" loading="lazy" /></button>
-    <button class="storia-item" type="button" data-full="foto/storico-2007-persone-lavori-01.jpg"><img src="foto/storico-2007-persone-lavori-01-sm.jpg" alt="The works" loading="lazy" /></button>
-    <button class="storia-item" type="button" data-full="foto/storico-2007-cantiere-02.jpg"><img src="foto/storico-2007-cantiere-02-sm.jpg" alt="The building site" loading="lazy" /></button>
-    <button class="storia-item" type="button" data-full="foto/storico-2007-interno-arco-cantiere-01.jpg"><img src="foto/storico-2007-interno-arco-cantiere-01-sm.jpg" alt="The interior during the works" loading="lazy" /></button>
-    <button class="storia-item" type="button" data-full="foto/storico-2007-muro-a-secco-01.jpg"><img src="foto/storico-2007-muro-a-secco-01-sm.jpg" alt="Dry-stone walls" loading="lazy" /></button>
-    <button class="storia-item" type="button" data-full="foto/storico-2007-vialetto-01.jpg"><img src="foto/storico-2007-vialetto-01-sm.jpg" alt="The path" loading="lazy" /></button>
-    <button class="storia-item" type="button" data-full="foto/storico-2007-giardino-01.jpg"><img src="foto/storico-2007-giardino-01-sm.jpg" alt="The garden" loading="lazy" /></button>
-    <button class="storia-item" type="button" data-full="foto/storico-2007-giardino-pini-01.jpg"><img src="foto/storico-2007-giardino-pini-01-sm.jpg" alt="Pines and scrub" loading="lazy" /></button>
-  </div>
-  </div>
-  <button class="fold-btn" type="button" data-target="storiaFold" data-open="Show less" data-closed="Show all photos">Show all photos</button>
-</section>
 
 <!-- ═══════════ LIGHTBOX ═══════════ -->
 <div class="lightbox" id="lightbox" aria-hidden="true">
@@ -1354,7 +1295,6 @@
       <a href="#trullo">The Trullo</a>
       <a href="#camere">Rooms</a>
       <a href="#gallery">Gallery</a>
-      <a href="#storia">How it was</a>
       <a href="#features">Amenities</a>
       <a href="#map">Location</a>
       <a href="#booking">Book</a>
@@ -1475,7 +1415,7 @@
     const visible = galItems.filter(x => !x.classList.contains('hidden'));
     lbOpen(visible.map(x => ({ src: x.dataset.full, cap: x.querySelector('img').alt })), visible.indexOf(it));
   }));
-  // Galleria e Come eravamo: apri / chiudi
+  // Galleria: apri / chiudi
   document.querySelectorAll('.fold-btn').forEach(btn => {
     const box = document.getElementById(btn.dataset.target);
     btn.addEventListener('click', () => {
@@ -1489,11 +1429,6 @@
     const box = document.getElementById('galFold'), btn = document.querySelector('[data-target="galFold"]');
     box.classList.add('open'); btn.textContent = btn.dataset.open;
   }));
-
-  // Come eravamo
-  const stItems = [...document.querySelectorAll('.storia-item')];
-  const stList = stItems.map(x => ({ src: x.dataset.full, cap: x.querySelector('img').alt }));
-  stItems.forEach((it, i) => it.addEventListener('click', () => lbOpen(stList, i)));
 </script>
 
 </body>
